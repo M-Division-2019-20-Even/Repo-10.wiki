@@ -21,6 +21,14 @@ The Peda Making Machine produces uniformly formed pedas (dough balls) at a high 
 |12.|Steel|To house the machine|
 
 ## EXISTING PROJECTS AND THEIR REFERENCES:
-1.AKSAR FOOD MACHINE LLP
+1.LINK - https://youtu.be/Wj_JyBH8QQM
 
-  LINK - https://youtu.be/Wj_JyBH8QQM
+2.LINK - https://youtu.be/yYWyeJKfCbk
+
+3.LINK - https://youtu.be/_256V6lPeYE 
+
+4.LINK - https://youtu.be/WIJossiUQto
+
+5.LINK - https://youtu.be/_Xs6MBbQND8
+
+6.LINK - https://youtu.be/b9GNImNK89g
