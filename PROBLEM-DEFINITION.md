@@ -21,28 +21,49 @@ Diminishing skilled labour for rolling sweets the Pedalboards dough balls has cr
 ## 1.2 Basic Survey and requirements
 |Observations from the surveys|Requirements|
 |-|-|
+|Weight of the machine|It should be portable|
+|Cost|It should be economically offer able|
+|Power|It should consume less power|
+|Size|It should be of convenient size|
 ---
 
 ## 1.3 Identifying Client's Objectives
 |Sl.No|Objectives|
 |-|-|
+|1.|Cut the dough into small balls.|
+|2.|Semi-automatic|
+|3.|portable|
+|4.|user friendly|
+|5.|Hygienic|
+
 
 |Problem definition version 1.1 :- |
 |-|
+The machine should cut the dough into small balls. The machine should be semi-automatic,portable. The machine must be user friendly and hygienic.
 ---
 
 ## 1.4 Identify constraints
 |Sl.No|Constraints|
 |-|-|
+|1.|The cost must be less than Rs.4000.|
+|2.|Continuously work for 3 hours|
+
 
 |Problem definition version 1.2 :- |
 |-|
 ---
+The machine should cut the dough into small balls. The machine should be semi-automatic,portable. The machine must be user friendly and hygienic. The cost for the machine must be less than Rs. 4000. The machine should continuously for 3 hours.
 
 ## 1.5 Establish Functions
 |Sl.No|Functions|
 |-|-|
+|1.|Count the number of pedas.|
+|2.|Change the shape of the peda|
+|3.|Indicate the on and off state of the machine|
+|4.|Vary the speed|
 
 |Problem definition version 1.3 :- |
 |-|
 ---
+The machine should cut the dough into small balls. The machine should be semi-automatic,portable. The machine must be user friendly and hygienic. The cost for the machine must be less than Rs. 4000. The machine should continuously for 3 hours.The machine should count the number of pedals produced. It should change the shape of the 
+peda. It must indicate the on and off state. The machine should vary the speed.
