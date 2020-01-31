@@ -28,6 +28,9 @@ The Peda Making Machine produces uniformly formed pedas (dough balls) at a high 
 
 2.LINK - https://youtu.be/yYWyeJKfCbk
 
+![Screenshot 2020-01-31 at 9 19 19 PM](https://user-images.githubusercontent.com/59868781/73553137-6f71a980-446f-11ea-80b7-a053db32c9de.png)
+
+
 3.LINK - https://youtu.be/_256V6lPeYE 
 
 4.LINK - https://youtu.be/WIJossiUQto
