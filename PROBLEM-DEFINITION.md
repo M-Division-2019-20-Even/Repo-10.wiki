@@ -51,7 +51,6 @@ The machine should cut the dough into small balls. The machine should be semi-au
 
 |Problem definition version 1.2 :- |
 |-|
----
 The machine should cut the dough into small balls. The machine should be semi-automatic,portable. The machine must be user friendly and hygienic. The cost for the machine must be less than Rs. 4000. The machine should continuously for 3 hours.
 
 ## 1.5 Establish Functions
@@ -64,6 +63,5 @@ The machine should cut the dough into small balls. The machine should be semi-au
 
 |Problem definition version 1.3 :- |
 |-|
----
 The machine should cut the dough into small balls. The machine should be semi-automatic,portable. The machine must be user friendly and hygienic. The cost for the machine must be less than Rs. 4000. The machine should continuously for 3 hours.The machine should count the number of pedals produced. It should change the shape of the 
 peda. It must indicate the on and off state. The machine should vary the speed.
