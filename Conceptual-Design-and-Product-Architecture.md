@@ -16,9 +16,10 @@
 
 ---
 ## Functional Clustering:
+![Screenshot 2020-02-03 at 8 56 36 PM](https://user-images.githubusercontent.com/59868781/73665977-0c2e8400-46c8-11ea-8eb6-dcc16b6a253c.png)
 
 
-
+---
 ## Sub-system identified:
 
 1.Dough Collector
