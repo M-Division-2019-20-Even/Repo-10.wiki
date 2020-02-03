@@ -37,3 +37,24 @@
 
 ---
 ## Concept Generation:
+
+---
+## Concept Selection:
+
+### Weightage to objectives:
+|Sl.no|Objectives|Weightages|
+|-|-|-|
+
+---
+### Pugh Chart:
+|Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
+|-|-|-|-|-|
+
+---
+### Justification:
+
+|Concepts|Objectives|Score given|Justification|
+|-|-|-|-|
+
+---
+### Selected Design:
