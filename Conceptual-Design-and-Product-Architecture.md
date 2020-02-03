@@ -12,13 +12,10 @@
 ---
 ## Function Tree:
 
-![Screenshot 2020-02-01 at 8 43 16 PM](https://user-images.githubusercontent.com/59868781/73594492-ee7ce580-4534-11ea-8642-0eb38e130927.png)
-
 
 ---
 ## Functional Clustering:
 
-![Screenshot 2020-02-01 at 8 52 02 PM](https://user-images.githubusercontent.com/59868781/73594519-27b55580-4535-11ea-9acb-89ca3d0985a5.png)
 
 
 ## Sub-system identified:
