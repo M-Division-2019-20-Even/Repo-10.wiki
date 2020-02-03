@@ -44,17 +44,49 @@
 ### Weightage to objectives:
 |Sl.no|Objectives|Weightages|
 |-|-|-|
+|1.|Semi-automatic|9|
+|2.|Portable|7|
+|3.|User-friendly|8|
+|4.|Hygienic|7|
 
 ---
 ### Pugh Chart:
 |Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
 |-|-|-|-|-|
+|Semi-automatic|-|DATUM|+|++|
+|Portable|0|DATUM|+|0|
+|User-friendly|+|DATUM|++|++|
+|Hygienic|0|DATUM|0|+|
+|+ score|8|0|32|41|
+|- score|16|0|0|0|
+|Total|-8|0|32|41|
+
 
 ---
 ### Justification:
 
 |Concepts|Objectives|Score given|Justification|
 |-|-|-|-|
-
+|Concept 1||||
+||Semi-automatic|-|The machine has no sugar coating mechanism.|
+||Portable|0|It is portable.|
+||User-friendly|+|The operator needs to handle sugar coating by himself.|
+||Hygienic|0|It is hygienic|
+|Concept 2||||
+||Semi-automatic|DATUM|The machine has less sugar coating mechanism.|
+||Portable|DATUM|It is portable.|
+||User-friendly|DATUM|The operator needs to look over the quantity of sugar level continuously.|
+||Hygienic|DATUM|It is hygienic|
+|Concept 3||||
+||Semi-automatic|+|The machine works fine.|
+||Portable|+|It is portable.|
+||User-friendly|++|The machine is user friendly.|
+||Hygienic|0|It is hygienic|
+|Concept 4||||
+||Semi-automatic|++|The machine works fine.|
+||Portable|0|It is portable.|
+||User-friendly|++|The machine is user friendly and has sufficient sugar coating.|
+||Hygienic|0|It is hygienic|
 ---
 ### Selected Design:
+The selected design is CONCEPT DESIGN 4
