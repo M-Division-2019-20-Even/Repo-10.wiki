@@ -8,7 +8,7 @@
 |3.|Cut the dough into small balls|
 |4.|Count the number of balls|
 |5.|Sugar coating|
-|6.|Carry the coated balls|
+|6.|Collect the coated balls|
 ---
 ## Function Tree:
 ![Screenshot 2020-02-03 at 8 57 16 PM](https://user-images.githubusercontent.com/59868781/73665900-ebfec500-46c7-11ea-828c-9c022b86a018.png)
