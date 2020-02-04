@@ -38,17 +38,20 @@
 ---
 ## Concept Generation:
 
-Concept 1:
+**Concept 1:**
 ![1 (1)](https://user-images.githubusercontent.com/59868781/73719668-1c854400-4746-11ea-8386-8fd15f047616.jpg)
 
-Concept 2:
+**Concept 2:**
 ![2](https://user-images.githubusercontent.com/59868781/73720772-c239b280-4748-11ea-9502-27c8fefddf79.jpg)
 
 
-Concept 3:![3](https://user-images.githubusercontent.com/59868781/73720856-f44b1480-4748-11ea-8786-4785ea45b1d0.jpg)
+**Concept 3:**
+![3](https://user-images.githubusercontent.com/59868781/73720856-f44b1480-4748-11ea-8786-4785ea45b1d0.jpg)
 
 
-Concept 4:
+**Concept 4:**
+![4](https://user-images.githubusercontent.com/59868781/73720932-1fcdff00-4749-11ea-9ea5-b0a3612d95d1.jpg)
+
 
 ---
 ## Concept Selection:
@@ -65,13 +68,13 @@ Concept 4:
 ### Pugh Chart:
 |Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
 |-|-|-|-|-|
-|Semi-automatic|-|DATUM|+|++|
-|Portable|0|DATUM|+|0|
-|User-friendly|+|DATUM|++|++|
-|Hygienic|0|DATUM|0|+|
-|+ score|8|0|32|41|
-|- score|16|0|0|0|
-|Total|-8|0|32|41|
+|Semi-automatic|-|DATUM|--|+|
+|Portable|-|DATUM|+|++|
+|User-friendly|0|DATUM|-|-|
+|Hygienic|--|DATUM|-|+|
+|+ score|0|0|7|30|
+|- score|23|0|33|8|
+|Total|-23|0|-26|22|
 
 
 ---
@@ -81,24 +84,26 @@ Concept 4:
 |-|-|-|-|
 |Concept 1||||
 ||Semi-automatic|-|The machine has no sugar coating mechanism.|
-||Portable|0|It is portable.|
-||User-friendly|+|The operator needs to handle sugar coating by himself.|
-||Hygienic|0|It is hygienic|
+||Portable|-|It is portable.|
+||User-friendly|0|The operator needs to handle sugar coating by himself.|
+||Hygienic|--|The percentage of hygienic is less|
 |Concept 2||||
-||Semi-automatic|DATUM|The machine has less sugar coating mechanism.|
+||Semi-automatic|DATUM|The machine has sugar coating mechanism.|
 ||Portable|DATUM|It is portable.|
-||User-friendly|DATUM|The operator needs to look over the quantity of sugar level continuously.|
+||User-friendly|DATUM|The machine is user-friendly.|
 ||Hygienic|DATUM|It is hygienic|
 |Concept 3||||
-||Semi-automatic|+|The machine works fine.|
+||Semi-automatic|--|The machine works fine but not up to the mark as that of datum.|
 ||Portable|+|It is portable.|
-||User-friendly|++|The machine is user friendly.|
-||Hygienic|0|It is hygienic|
+||User-friendly|-|The machine is user friendly but less as compared to datum.|
+||Hygienic|-|It is hygienic|
 |Concept 4||||
-||Semi-automatic|++|The machine works fine.|
-||Portable|0|It is portable.|
-||User-friendly|++|The machine is user friendly and has sufficient sugar coating.|
-||Hygienic|0|It is hygienic|
+||Semi-automatic|+|The machine works fine as compared to datum.|
+||Portable|++|It is portable.|
+||User-friendly|-|The machine is user friendly and has sufficient sugar coating.|
+||Hygienic|+|It is hygienic|
 ---
 ### Selected Design:
 The selected design is CONCEPT DESIGN 4
+
+![4](https://user-images.githubusercontent.com/59868781/73720932-1fcdff00-4749-11ea-9ea5-b0a3612d95d1.jpg)
