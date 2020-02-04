@@ -38,18 +38,18 @@
 ---
 ## Concept Generation:
 
-**Concept 1:**
+## **Concept 1:**
 ![1 (1)](https://user-images.githubusercontent.com/59868781/73719668-1c854400-4746-11ea-8386-8fd15f047616.jpg)
 
-**Concept 2:**
+## **Concept 2:**
 ![2](https://user-images.githubusercontent.com/59868781/73720772-c239b280-4748-11ea-9502-27c8fefddf79.jpg)
 
 
-**Concept 3:**
+## **Concept 3:**
 ![3](https://user-images.githubusercontent.com/59868781/73720856-f44b1480-4748-11ea-8786-4785ea45b1d0.jpg)
 
 
-**Concept 4:**
+## **Concept 4:**
 ![4](https://user-images.githubusercontent.com/59868781/73720932-1fcdff00-4749-11ea-9ea5-b0a3612d95d1.jpg)
 
 
