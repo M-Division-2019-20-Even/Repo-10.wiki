@@ -42,6 +42,8 @@ Concept 1:
 ![1 (1)](https://user-images.githubusercontent.com/59868781/73719668-1c854400-4746-11ea-8386-8fd15f047616.jpg)
 
 Concept 2:
+![2](https://user-images.githubusercontent.com/59868781/73720772-c239b280-4748-11ea-9502-27c8fefddf79.jpg)
+
 
 Concept 3:
 
