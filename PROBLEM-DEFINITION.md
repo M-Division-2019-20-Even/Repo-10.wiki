@@ -49,7 +49,7 @@ The machine should be semi-automatic,portable. The machine must be user friendly
 
 |Problem definition version 1.2 :- |
 |-|
-The machine should be semi-automatic,portable. The machine must be user friendly and hygienic. The cost for the machine must be less than Rs. 4000. The machine should continuously for 3 hours.
+The machine should be semi-automatic,portable. The machine must be user friendly and hygienic. The cost for the machine must be less than Rs. 4000. The machine should continuously work for 3 hours.
 
 ## 1.5 Establish Functions
 |Sl.No|Functions|
@@ -59,4 +59,4 @@ The machine should be semi-automatic,portable. The machine must be user friendly
 
 |Problem definition version 1.3 :- |
 |-|
-The machine should be semi-automatic,portable. The machine must be user friendly and hygienic. The cost for the machine must be less than Rs. 4000. The machine should continuously for 3 hours.TIt must indicate the on and off state.
+The machine should be semi-automatic,portable. The machine must be user friendly and hygienic. The cost for the machine must be less than Rs. 4000. The machine should continuously work for 3 hours.TIt must indicate the on and off state.
