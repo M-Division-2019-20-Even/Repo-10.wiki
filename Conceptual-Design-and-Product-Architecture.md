@@ -39,6 +39,7 @@
 ## Concept Generation:
 
 Concept 1:
+![1 (1)](https://user-images.githubusercontent.com/59868781/73719668-1c854400-4746-11ea-8386-8fd15f047616.jpg)
 
 Concept 2:
 
