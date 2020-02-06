@@ -69,6 +69,7 @@
 |2.|Portable|7|
 |3.|User-friendly|8|
 |4.|Hygienic|7|
+|5.|Easy to clean|9|
 
 
 ---
@@ -79,9 +80,10 @@
 |Portable|-|DATUM|+|++|
 |User-friendly|0|DATUM|-|-|
 |Hygienic|--|DATUM|-|+|
-|+ score|0|0|7|30|
-|- score|23|0|33|8|
-|Total|-23|0|-26|22|
+|Easy to clean|++|DATUM|--|+|
+|+ score|18|0|7|39|
+|- score|30|0|51|8|
+|Total|-12|0|-44|31|
 
 
 ---
@@ -94,21 +96,25 @@
 ||Portable|-|It is portable.|
 ||User-friendly|0|The operator needs to handle sugar coating by himself.|
 ||Hygienic|--|The percentage of hygienic is less|
+||Easy to clean|++|The parts can be separated and cleaned easily as compared to datum.|
 |Concept 2||||
 ||Semi-automatic|DATUM|The machine has sugar coating mechanism.|
 ||Portable|DATUM|It is portable.|
 ||User-friendly|DATUM|The machine is user-friendly.|
 ||Hygienic|DATUM|It is hygienic|
+||Easy to clean|DATUM|it can be cleaned.|
 |Concept 3||||
 ||Semi-automatic|--|The machine works fine but not up to the mark as that of datum.|
 ||Portable|+|It is portable.|
 ||User-friendly|-|The machine is user friendly but less as compared to datum.|
 ||Hygienic|-|It is hygienic|
+||Easy to clean|--|It parts are large and it is difficult to clean as compared to datum.|
 |Concept 4||||
 ||Semi-automatic|+|The machine works fine as compared to datum.|
 ||Portable|++|It is portable.|
 ||User-friendly|-|The machine is user friendly and has sufficient sugar coating.|
 ||Hygienic|+|It is hygienic|
+||Easy to clean|+|It doesn't require much efforts to clean as compared to datum.|
 ---
 ## Selected Design:
 
