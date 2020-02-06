@@ -3,15 +3,15 @@
 ## Establishing Functions:
 |Sl.no|Functions|
 |-|-|
-|1.|collect and store the dough|
-|2.|Push/drag the dough|
-|3.|Cut the dough into small balls|
-|4.|Count the number of balls|
-|5.|Sugar coating|
-|6.|Collect the coated balls|
+|1.|indicate the on and off state|
+|2.|collect and store the dough|
+|3.|Push/drag the dough|
+|4.|Cut the dough into small balls|
+|5.|Count the number of balls|
+|6.|Sugar coating|
+|7.|Collect the coated balls|
 ---
 ## Function Tree:
-![Screenshot 2020-02-03 at 8 57 16 PM](https://user-images.githubusercontent.com/59868781/73665900-ebfec500-46c7-11ea-828c-9c022b86a018.png)
 
 
 ---
