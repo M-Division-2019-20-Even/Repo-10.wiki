@@ -33,6 +33,8 @@
 
 ---
 ## Establishing Means –Morphological Chart:
+![Screenshot 2020-02-06 at 12 17 52 PM](https://user-images.githubusercontent.com/59868781/73912550-c5fd3e80-48da-11ea-81f5-0302d02470ad.png)
+
 
 
 
