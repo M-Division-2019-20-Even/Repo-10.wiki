@@ -51,7 +51,7 @@
 
 
 ## **Concept 3:**
-![3](https://user-images.githubusercontent.com/59868781/73720856-f44b1480-4748-11ea-8786-4785ea45b1d0.jpg)
+![3](https://user-images.githubusercontent.com/59868781/73913127-3c4e7080-48dc-11ea-8037-d0cdd7409719.jpg)
 
 
 ## **Concept 4:**
