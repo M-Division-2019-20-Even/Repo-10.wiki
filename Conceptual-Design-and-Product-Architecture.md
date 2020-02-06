@@ -12,6 +12,7 @@
 |7.|Collect the coated balls|
 ---
 ## Function Tree:
+![Screenshot 2020-02-06 at 11 57 59 AM](https://user-images.githubusercontent.com/59868781/73911492-0a3b0f80-48d8-11ea-8680-62ee2ca457ba.png)
 
 
 ---
