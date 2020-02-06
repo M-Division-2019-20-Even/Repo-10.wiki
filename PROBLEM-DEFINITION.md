@@ -11,8 +11,11 @@ Diminishing skilled labour for rolling sweets the Pedalboards dough balls has cr
 |3|Should the machine be user friendly?|**Yes**|Objective|
 |4|How much the machine must cost?|The machine must **cost less than Rs. 4000**|Constraint|
 |5|Should the machine work continuously?|Yes, the machine should **work continuously for minimum of 3 hours**|Constraint|
-|6|What other features you expect in the machine?| The machine should **indicate the on and off state**.|Functions|
+|6|What other features you expect in the machine?| The machine should **indicate the on and off state**. And it should count and display the number of pedhas made.|Functions|
 |7|Do you want to add some more objectives?|The machine should be **hygienic**. It should be **easy to clean**.|Objectives|
+|8|What should be the weight of the machine?|The weight to the machine should be less than 15 kg.|Constraint|
+|9|The sugar must be done manually or by the machine?|The machine should do the sugar coating.|Function|
+
 
 
 ---
@@ -33,11 +36,12 @@ Diminishing skilled labour for rolling sweets the Pedalboards dough balls has cr
 |2.|portable|
 |3.|user friendly|
 |4.|Hygienic|
+|5.|Easy to clean|
 
 
 |Problem definition version 1.1 :- |
 |-|
-The machine should be semi-automatic,portable. The machine must be user friendly and hygienic.
+The machine should be semi-automatic,portable. The machine must be user friendly and hygienic. It should be easy to clean the machine after use.
 ---
 
 ## 1.4 Identify constraints
@@ -45,16 +49,18 @@ The machine should be semi-automatic,portable. The machine must be user friendly
 |-|-|
 |1.|The cost must be less than Rs.4000.|
 |2.|Continuously work for 3 hours|
+|3.|The weight must be less than 15 kg|
 
 
 |Problem definition version 1.2 :- |
 |-|
-The machine should be semi-automatic,portable. The machine must be user friendly and hygienic. The cost for the machine must be less than Rs. 4000. The machine should continuously work for 3 hours.
+The machine should be semi-automatic,portable. The machine must be user friendly and hygienic. It should be easy to clean the machine after use. It should be easy to clean the machine after use. The cost for the machine must be less than Rs. 4000. The machine should continuously work for 3 hours, weight of the machine should be less than 15 kg.
 
 ## 1.5 Establish Functions
 |Sl.No|Functions|
 |-|-|
 |1.|Indicate the on and off state of the machine|
+|2.|
 
 
 |Problem definition version 1.3 :- |
