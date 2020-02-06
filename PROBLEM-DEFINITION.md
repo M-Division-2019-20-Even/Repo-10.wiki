@@ -1,7 +1,7 @@
 ### PROBLEM DEFINITION
 ---
 ## NEED STATEMENT:
-Diminishing skilled labour for rolling sweets the Pedalboards dough balls has created a need for a machine which can not only roll Peda but also could be extended to make gulab jamun, laddu making. There is also similar need from department of modern horticulture for making clay balls.
+Diminishing skilled labour for rolling sweets the Pedalboards dough balls has created a need for a machine which can roll Peda.
 
 ## 1.1 Question And Answer:
 ||Question|Answer|Objective/Constraint/Function|
