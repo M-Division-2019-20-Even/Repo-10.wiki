@@ -55,6 +55,7 @@
 
 
 ## **Concept 4:**
+![4](https://user-images.githubusercontent.com/59868781/73913130-3f496100-48dc-11ea-9ae7-05dd739418c7.jpg)
 
 
 
@@ -68,6 +69,7 @@
 |2.|Portable|7|
 |3.|User-friendly|8|
 |4.|Hygienic|7|
+
 
 ---
 ### Pugh Chart:
@@ -112,4 +114,4 @@
 
 The selected design is **CONCEPT DESIGN 4**
 
-![4](https://user-images.githubusercontent.com/59868781/73720932-1fcdff00-4749-11ea-9ea5-b0a3612d95d1.jpg)
+![4](https://user-images.githubusercontent.com/59868781/73913130-3f496100-48dc-11ea-9ae7-05dd739418c7.jpg)
