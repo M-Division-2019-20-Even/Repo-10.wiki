@@ -17,7 +17,7 @@
 
 ---
 ## Functional Clustering:
-![Screenshot 2020-02-03 at 8 56 36 PM](https://user-images.githubusercontent.com/59868781/73665977-0c2e8400-46c8-11ea-8eb6-dcc16b6a253c.png)
+![Screenshot 2020-02-06 at 12 05 35 PM](https://user-images.githubusercontent.com/59868781/73911970-4fac0c80-48d9-11ea-8466-f469172b4eb0.png)
 
 
 ---
@@ -33,8 +33,7 @@
 
 ---
 ## Establishing Means –Morphological Chart:
-![Screenshot 2020-02-02 at 1 49 11 PM](https://user-images.githubusercontent.com/59868781/73605320-de134c00-45c2-11ea-95ba-18f75148fa20.png)
-![Screenshot 2020-02-02 at 1 47 17 PM](https://user-images.githubusercontent.com/59868781/73605321-df447900-45c2-11ea-8c64-93e0dfa614d8.png)
+
 
 ---
 ## Concept Generation:
