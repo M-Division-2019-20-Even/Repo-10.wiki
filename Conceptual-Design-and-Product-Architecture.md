@@ -55,7 +55,7 @@
 
 
 ## **Concept 4:**
-![4](https://user-images.githubusercontent.com/59868781/73720932-1fcdff00-4749-11ea-9ea5-b0a3612d95d1.jpg)
+
 
 
 ---
