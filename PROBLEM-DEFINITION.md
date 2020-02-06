@@ -11,10 +11,10 @@ Diminishing skilled labour for rolling sweets the Pedalboards dough balls has cr
 |3|Should the machine be user friendly?|**Yes**|Objective|
 |4|How much the machine must cost?|The machine must **cost less than Rs. 4000**|Constraint|
 |5|Should the machine work continuously?|Yes, the machine should **work continuously for minimum of 3 hours**|Constraint|
-|6|What other features you expect in the machine?| The machine should **indicate the on and off state**. And it should count and display the number of pedhas made.|Functions|
+|6|What other features you expect in the machine?| The machine should **indicate the on and off state**. And it should **count and display the number of pedhas** made.|Functions|
 |7|Do you want to add some more objectives?|The machine should be **hygienic**. It should be **easy to clean**.|Objectives|
-|8|What should be the weight of the machine?|The weight to the machine should be less than 15 kg.|Constraint|
-|9|The sugar must be done manually or by the machine?|The machine should do the sugar coating.|Function|
+|8|What should be the weight of the machine?|The **weight** to the machine should be **less than 15 kg**.|Constraint|
+|9|The sugar must be done manually or by the machine?|The **machine should do the sugar coating**.|Function|
 
 
 
@@ -60,9 +60,14 @@ The machine should be semi-automatic,portable. The machine must be user friendly
 |Sl.No|Functions|
 |-|-|
 |1.|Indicate the on and off state of the machine|
-|2.|
+|2.|Collect and store the dough|
+|3.|Push/drag the dough|
+|4.|Cut the dough into small balls.|
+|5.|Count and display the number of balls|
+|6.|Sugar coating|
+|7.|Collect the coated balls|
 
 
 |Problem definition version 1.3 :- |
 |-|
-The machine should be semi-automatic,portable. The machine must be user friendly and hygienic. The cost for the machine must be less than Rs. 4000. The machine should continuously work for 3 hours.TIt must indicate the on and off state.
+The machine should be semi-automatic,portable. The machine must be user friendly and hygienic. It should be easy to clean the machine after use. It should be easy to clean the machine after use. The cost for the machine must be less than Rs. 4000. The machine should continuously work for 3 hours, weight of the machine should be less than 15 kg. The machine must indicate the on and off state of the machine, the machine should collect and store the dough. it should push/drag the dough, then cut the dough into small balls, display the number of balls by counting them, then coat the balls and collect the sugar coated.
