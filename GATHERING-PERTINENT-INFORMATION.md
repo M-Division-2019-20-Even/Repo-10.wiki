@@ -19,6 +19,7 @@ The Peda Making Machine produces uniformly formed pedas (dough balls) at a high 
 |10.|Container|It is used to store the dough|
 |11.|Screw Feeder|It is used to drag the dough inside the machine|
 |12.|Steel|To house the machine|
+|13.|Sensors|To sense the object.|
 
 ## EXISTING PROJECTS AND THEIR REFERENCES:
 1.LINK - https://youtu.be/Wj_JyBH8QQM
