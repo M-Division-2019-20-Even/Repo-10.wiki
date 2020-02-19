@@ -27,6 +27,7 @@
 
 Sub-system 2 (Processing Unit):
 ### 3D Model:
+![SCREW](https://user-images.githubusercontent.com/59868781/74886516-61dc7f00-539e-11ea-9d86-be9a1c8aaa6b.jpg)
 
 ### Flow Chart:
 ### Circuit Diagram:
