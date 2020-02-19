@@ -41,6 +41,9 @@ Sub-system 2 (Processing Unit):
 
 ## Sub-system 3 (Interface Unit):
 ### 3D Model:
+![IR SENSOR](https://user-images.githubusercontent.com/59868781/74887194-4d00eb00-53a0-11ea-9f4c-7fa5480a984c.jpg)
+![LCD SCREEN](https://user-images.githubusercontent.com/59868781/74887203-4f634500-53a0-11ea-9b14-6fc2dafd1386.jpg)
+
 ### Flow Chart:
 ### Circuit Diagram:
 ### Bill Of Materials:
