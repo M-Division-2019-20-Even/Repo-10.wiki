@@ -12,12 +12,10 @@
 |7.|Collect the coated balls|
 ---
 ## Function Tree:
-![Screenshot 2020-02-06 at 11 57 59 AM](https://user-images.githubusercontent.com/59868781/73911492-0a3b0f80-48d8-11ea-8680-62ee2ca457ba.png)
 
 
 ---
 ## Functional Clustering:
-![Screenshot 2020-02-06 at 12 05 35 PM](https://user-images.githubusercontent.com/59868781/73911970-4fac0c80-48d9-11ea-8466-f469172b4eb0.png)
 
 
 ---
@@ -55,7 +53,7 @@
 
 
 ## **Concept 4:**
-![4](https://user-images.githubusercontent.com/59868781/73913130-3f496100-48dc-11ea-9ae7-05dd739418c7.jpg)
+
 
 
 
@@ -120,4 +118,4 @@
 
 The selected design is **CONCEPT DESIGN 4**
 
-![4](https://user-images.githubusercontent.com/59868781/73913130-3f496100-48dc-11ea-9ae7-05dd739418c7.jpg)
+
