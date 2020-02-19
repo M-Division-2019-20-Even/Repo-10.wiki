@@ -45,5 +45,7 @@ Sub-system 2 (Processing Unit):
 ![LCD SCREEN](https://user-images.githubusercontent.com/59868781/74887203-4f634500-53a0-11ea-9b14-6fc2dafd1386.jpg)
 
 ### Flow Chart:
+![Screenshot 2020-02-20 at 5 20 03 AM](https://user-images.githubusercontent.com/59868781/74887346-af59eb80-53a0-11ea-91d0-dff5aa6a3018.png)
+
 ### Circuit Diagram:
 ### Bill Of Materials:
