@@ -18,6 +18,8 @@
 ![Screenshot 2020-02-20 at 4 45 29 AM](https://user-images.githubusercontent.com/59868781/74885569-ec6faf00-539b-11ea-9cd8-d91c470eb87d.png)
 
 
-### Circuit Diagram::
+### Circuit Diagram:
+![Screenshot 2020-02-20 at 4 47 23 AM](https://user-images.githubusercontent.com/59868781/74885740-538d6380-539c-11ea-8c72-92782d5af68e.png)
+
 
 ### Bill Of Materials:
