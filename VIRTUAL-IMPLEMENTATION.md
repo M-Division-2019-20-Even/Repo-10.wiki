@@ -38,3 +38,9 @@ Sub-system 2 (Processing Unit):
 
 ### Bill Of Materials:
 ![Screenshot 2020-02-20 at 4 04 07 AM](https://user-images.githubusercontent.com/59868781/74886597-92241d80-539e-11ea-9eca-2b38ca6d5a5d.png)
+
+## Sub-system 3 (Interface Unit):
+### 3D Model:
+### Flow Chart:
+### Circuit Diagram:
+### Bill Of Materials:
