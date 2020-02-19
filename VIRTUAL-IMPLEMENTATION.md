@@ -12,5 +12,6 @@
 ### 3D Model:
 ![Container](https://user-images.githubusercontent.com/59868781/74884196-9e0ce100-5398-11ea-8014-9ab9a4c66b15.jpg)
 
+![DC Motor](https://user-images.githubusercontent.com/59868781/74884872-3bb4e000-539a-11ea-8a25-5875c4da0e72.jpg)
 
 ### Flow Chart:
