@@ -15,3 +15,7 @@
 ![DC Motor](https://user-images.githubusercontent.com/59868781/74884872-3bb4e000-539a-11ea-8a25-5875c4da0e72.jpg)
 
 ### Flow Chart:
+
+### Circuit Diagram::
+
+### Bill Of Materials:
