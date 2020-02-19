@@ -32,6 +32,9 @@
 
 ---
 ## Establishing Means –Morphological Chart:
+![Screenshot 2020-02-20 at 3 19 35 AM](https://user-images.githubusercontent.com/59868781/74879862-10c58e80-5390-11ea-907a-63ea8772f4e3.png)
+
+![Screenshot 2020-02-20 at 3 20 01 AM](https://user-images.githubusercontent.com/59868781/74879869-128f5200-5390-11ea-9ead-ee0618bcfeef.png)
 
 
 
