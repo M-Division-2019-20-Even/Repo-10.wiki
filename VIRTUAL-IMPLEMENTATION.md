@@ -57,7 +57,8 @@ NOT APPLICABLE
 ---
 ### Bill Of Materials:
 
-![Screenshot 2020-02-20 at 4 04 07 AM](https://user-images.githubusercontent.com/59868781/74886597-92241d80-539e-11ea-9eca-2b38ca6d5a5d.png)
+![Screenshot 2020-02-20 at 9 26 34 AM](https://user-images.githubusercontent.com/59868781/74899524-2b652b00-53c3-11ea-90cb-3501c9cc4396.png)
+
 
 ---
 ## Sub-system 3 (Interface Unit):
