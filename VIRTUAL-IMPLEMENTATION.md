@@ -51,7 +51,8 @@ NOT APPLICABLE
 
 ---
 ### Circuit Diagram:
-![IMG_20200219_203731](https://user-images.githubusercontent.com/59868781/74886690-cac3f700-539e-11ea-9173-6c530170ebe1.jpg)
+![Screenshot 2020-02-20 at 9 11 21 AM](https://user-images.githubusercontent.com/59868781/74898836-17b8c500-53c1-11ea-9487-28f4f6f5a4b2.png)
+
 
 ---
 ### Bill Of Materials:
