@@ -35,6 +35,14 @@
 ### 3D Model:
 ![SCREW](https://user-images.githubusercontent.com/59868781/74886516-61dc7f00-539e-11ea-9d86-be9a1c8aaa6b.jpg)
 
+![BLADE](https://user-images.githubusercontent.com/59868781/74887915-5b500680-53a2-11ea-9337-87ac361702a5.jpg)
+
+![SLIDER](https://user-images.githubusercontent.com/59868781/74887920-6014ba80-53a2-11ea-9737-8ce506a68584.jpg)
+
+![SUGAR COATING](https://user-images.githubusercontent.com/59868781/74887925-630fab00-53a2-11ea-8890-f55f02f94476.jpg)
+
+![DC Motor](https://user-images.githubusercontent.com/59868781/74887935-6a36b900-53a2-11ea-85ab-5c59b9f01adf.jpg)
+
 ---
 ### Flow Chart:
 
