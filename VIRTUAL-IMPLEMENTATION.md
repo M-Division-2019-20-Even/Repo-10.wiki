@@ -74,6 +74,8 @@ NOT APPLICABLE
 
 ---
 ### Circuit Diagram:
+![WhatsApp Image 2020-02-20 at 9 20 33 AM](https://user-images.githubusercontent.com/59868781/74899658-94e53980-53c3-11ea-99d2-bcc3f528e951.jpeg)
+
 
 ---
 ### Bill Of Materials:
