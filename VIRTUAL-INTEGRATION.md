@@ -3,9 +3,10 @@
 ## 3D MODEL:
 ![IMG_20200302_232924](https://user-images.githubusercontent.com/59868781/75705590-b0b0df80-5ce1-11ea-9b12-63248a930caf.jpg)
 
-![IMG_20200302_232953](https://user-images.githubusercontent.com/59868781/75705667-d6d67f80-5ce1-11ea-867d-23ac04177788.jpg)
 
 
 ## FLOWCHART:
 ## CIRCUIT DIAGRAM;
+![IMG_20200302_233054](https://user-images.githubusercontent.com/59868781/75705838-30d74500-5ce2-11ea-988f-4fac2a5d2d16.jpg)
+
 ## BILL OF MATERIALS:
