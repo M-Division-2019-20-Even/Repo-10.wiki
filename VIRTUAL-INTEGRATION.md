@@ -11,3 +11,4 @@
 ![IMG_20200302_233054](https://user-images.githubusercontent.com/59868781/75705838-30d74500-5ce2-11ea-988f-4fac2a5d2d16.jpg)
 
 ## BILL OF MATERIALS:
+![IMG_20200302_233216](https://user-images.githubusercontent.com/59868781/75706002-7dbb1b80-5ce2-11ea-8ab0-f77ce166be68.jpg)
