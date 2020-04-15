@@ -81,3 +81,8 @@ NOT APPLICABLE
 ### Bill Of Materials:
 
 ![Screenshot 2020-02-20 at 9 32 06 AM](https://user-images.githubusercontent.com/59868781/74899809-e8578780-53c3-11ea-91cc-8f3600ad9e95.png)
+
+
+---
+###
+3D MODEL:
