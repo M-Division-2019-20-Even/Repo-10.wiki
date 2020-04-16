@@ -84,6 +84,15 @@ NOT APPLICABLE
 
 
 ---
+
+###  Function Specification:
+---
+|s.no|Function|Specification|
+|-|-|-|
+|1.|Place to keep the dough|There will be a hopper to place the dough and send it for cutting purpose.|
+|2.|Sensing and display| After cutting the dough it will be sensed by the sensor and the number of peda's will be displayed not the screen.|
+|3.|Start and Stop button|As the machine is controlled by Arduino and it operates the motor as a part of safety measures we are the using button for on or off/ to control power supply to motor.|
+|4.| Sugar Coating|There will be container attached to motor in which sugar is poured and the container will rotate resulting that the peda gets coated.|
 ###
 3D MODEL:
 
