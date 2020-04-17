@@ -96,4 +96,4 @@ NOT APPLICABLE
 ###
 3D MODEL:
 
-LINK FOR THE FILES: [ipt.zip](https://github.com/M-Division-2019-20-Even/Repo-10/files/4482584/ipt.zip)
+LINK FOR THE FILES: 
