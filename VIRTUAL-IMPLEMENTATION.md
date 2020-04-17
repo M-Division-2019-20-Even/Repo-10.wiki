@@ -93,7 +93,11 @@ NOT APPLICABLE
 |2.|Sensing and display| After cutting the dough it will be sensed by the sensor and the number of peda's will be displayed not the screen.|
 |3.|Start and Stop button|As the machine is controlled by Arduino and it operates the motor as a part of safety measures we are the using button for on or off/ to control power supply to motor.|
 |4.| Sugar Coating|There will be container attached to motor in which sugar is poured and the container will rotate resulting that the peda gets coated.|
-###
-3D MODEL:
+
+###  Interface Specification:
+---
+
+
+### 3D MODEL:
 
 LINK FOR THE FILES: [ipt.zip](https://github.com/M-Division-2019-20-Even/Repo-10/files/4490972/ipt.zip)
