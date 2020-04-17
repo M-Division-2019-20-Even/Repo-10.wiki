@@ -96,6 +96,61 @@ NOT APPLICABLE
 
 ###  Interface Specification:
 ---
+Sub-system identified:
+
+1. Dough Collector
+
+2. Processing Unit
+
+3. Interface Unit
+
+|Dough Collector|Processing Unit|Interface Unit|
+|-|-|-|
+|Materail Interaction|YES|NO |
+|Data Interaction| No|No |
+|Spatial Interaction| YES|NO |
+
+
+
+|Processing Unit|Dough Collector|Interface Unit|
+|-|-|-|
+|Materail Interaction|YES |NO |
+|Data Interaction|NO|YES |
+|Spatial Interaction| YES|NO |
+
+
+
+|Interface Unit|Dough Collector|Processing Unit|
+|-|-|-|
+|Materail Interaction|NO |NO |
+|Data Interaction|NO | YES|
+|Spatial Interaction| NO|NO |
+
+
+
+
+|Dough Collector|Processing Unit|Interface Unit|
+|-|-|-|
+|Material Interaction|The dough collected is passed to the processing unit. | - |
+|Data Interaction| - | - |
+|Spatial Interaction| Degree of freedom is 0|Degree of freedom is 0 |
+
+
+
+|Processing Unit|Dough Collector|Interface Unit|
+|-|-|-|
+|Material Interaction|The dough which is collected will be received by the processing unit. | - |
+|Data Interaction| - |The number of balls will be counted. |
+|Spatial Interaction|Degree of freedom is 0 | Degree of freedom is 0|
+
+
+
+|Interface Unit|Dough Collector|Processing Unit|
+|-|-|-|
+|Material Interaction| - | - |
+|Data Interaction| - |The number of balls will be counted and displayed. |
+|Spatial Interaction| Degree of freedom is 0| Degree of freedom is 0|
+
 
 
 ### 3D MODEL:
